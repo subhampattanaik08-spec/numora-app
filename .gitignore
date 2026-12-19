@@ -1,0 +1,51 @@
+# ─── Dependencies ───────────────────────────────────────────────────────────
+node_modules/
+
+# ─── Build Output ───────────────────────────────────────────────────────────
+dist/
+dist-ssr/
+build/
+
+# ─── Logs ───────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ─── Environment / Secrets ──────────────────────────────────────────────────
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.secret
+*.key
+
+# ─── Test & Coverage ────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ─── Cache ──────────────────────────────────────────────────────────────────
+.vite/
+*.local
+.cache/
+
+# ─── Editor / OS ────────────────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── TypeScript ─────────────────────────────────────────────────────────────
+*.tsbuildinfo
